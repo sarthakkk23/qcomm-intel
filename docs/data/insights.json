@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:21:55+00:00",
+  "generated_at": "2026-11-30T10:41:33+00:00",
   "rules": [
     {
       "id": "share_shift",
@@ -22,6 +22,20 @@
       "description": "Share of recent Play Store reviews that are 1-2 star complaints about a theme moves at least 3.0 pts, week on week"
     }
   ],
-  "insights": [],
+  "insights": [
+    {
+      "rule": "share_shift",
+      "brand": "Zepto",
+      "source": "wikipedia",
+      "text": "Zepto's Wikipedia pageview share rose 4.2 pts week on week, from 31.0% to 35.2%.",
+      "value": 4.156,
+      "threshold": 3.0,
+      "strength": 1.39,
+      "window": [
+        "2026-11-23",
+        "2026-11-29"
+      ]
+    }
+  ],
   "errors": []
 }
