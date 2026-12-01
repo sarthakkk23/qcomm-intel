@@ -1,16 +1,16 @@
 {
-  "built_at": "2026-11-30T10:41:32+00:00",
+  "built_at": "2026-12-01T18:10:33+00:00",
   "latest_date": {
-    "gdelt": "2026-11-29",
-    "google_trends": "2026-11-29",
-    "play_reviews": "2026-11-30",
-    "play_store": "2026-11-30",
-    "wikipedia": "2026-11-29"
+    "gdelt": "2026-11-30",
+    "google_trends": "2026-11-30",
+    "play_reviews": "2026-12-01",
+    "play_store": "2026-12-01",
+    "wikipedia": "2026-11-30"
   },
   "rows": {
-    "raw": 15539,
-    "signals": 3710,
-    "share_of_signal": 600,
-    "states": 144
+    "raw": 15907,
+    "signals": 3780,
+    "share_of_signal": 606,
+    "states": 140
   }
 }
