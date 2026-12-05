@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:42:51+00:00",
+  "generated_at": "2026-12-05T09:53:22+00:00",
   "rules": [
     {
       "id": "share_shift",
@@ -27,13 +27,13 @@
       "rule": "share_shift",
       "brand": "Zepto",
       "source": "wikipedia",
-      "text": "Zepto's Wikipedia pageview share rose 6.5 pts week on week, from 31.2% to 37.8%.",
-      "value": 6.531,
+      "text": "Zepto's Wikipedia pageview share rose 4.7 pts week on week, from 33.0% to 37.7%.",
+      "value": 4.652,
       "threshold": 3.0,
-      "strength": 2.18,
+      "strength": 1.55,
       "window": [
-        "2026-11-26",
-        "2026-12-02"
+        "2026-11-28",
+        "2026-12-04"
       ]
     }
   ],

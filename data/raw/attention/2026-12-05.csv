@@ -1,0 +1,73 @@
+fetch_date,date,brand,source,metric,value
+2026-12-05,2026-11-05,Blinkit,wikipedia,wiki_pageviews,1206.0
+2026-12-05,2026-11-06,Blinkit,wikipedia,wiki_pageviews,1295.0
+2026-12-05,2026-11-07,Blinkit,wikipedia,wiki_pageviews,1107.0
+2026-12-05,2026-11-08,Blinkit,wikipedia,wiki_pageviews,922.0
+2026-12-05,2026-11-09,Blinkit,wikipedia,wiki_pageviews,1101.0
+2026-12-05,2026-11-10,Blinkit,wikipedia,wiki_pageviews,897.0
+2026-12-05,2026-11-11,Blinkit,wikipedia,wiki_pageviews,992.0
+2026-12-05,2026-11-12,Blinkit,wikipedia,wiki_pageviews,951.0
+2026-12-05,2026-11-13,Blinkit,wikipedia,wiki_pageviews,988.0
+2026-12-05,2026-11-14,Blinkit,wikipedia,wiki_pageviews,840.0
+2026-12-05,2026-11-15,Blinkit,wikipedia,wiki_pageviews,833.0
+2026-12-05,2026-11-16,Blinkit,wikipedia,wiki_pageviews,853.0
+2026-12-05,2026-11-17,Blinkit,wikipedia,wiki_pageviews,930.0
+2026-12-05,2026-11-18,Blinkit,wikipedia,wiki_pageviews,964.0
+2026-12-05,2026-11-19,Blinkit,wikipedia,wiki_pageviews,903.0
+2026-12-05,2026-11-20,Blinkit,wikipedia,wiki_pageviews,676.0
+2026-12-05,2026-11-21,Blinkit,wikipedia,wiki_pageviews,717.0
+2026-12-05,2026-11-22,Blinkit,wikipedia,wiki_pageviews,874.0
+2026-12-05,2026-11-23,Blinkit,wikipedia,wiki_pageviews,741.0
+2026-12-05,2026-11-24,Blinkit,wikipedia,wiki_pageviews,801.0
+2026-12-05,2026-11-25,Blinkit,wikipedia,wiki_pageviews,823.0
+2026-12-05,2026-11-26,Blinkit,wikipedia,wiki_pageviews,737.0
+2026-12-05,2026-11-27,Blinkit,wikipedia,wiki_pageviews,690.0
+2026-12-05,2026-11-28,Blinkit,wikipedia,wiki_pageviews,702.0
+2026-12-05,2026-11-29,Blinkit,wikipedia,wiki_pageviews,671.0
+2026-12-05,2026-11-30,Blinkit,wikipedia,wiki_pageviews,719.0
+2026-12-05,2026-12-01,Blinkit,wikipedia,wiki_pageviews,672.0
+2026-12-05,2026-12-02,Blinkit,wikipedia,wiki_pageviews,614.0
+2026-12-05,2026-12-03,Blinkit,wikipedia,wiki_pageviews,637.0
+2026-12-05,2026-12-04,Blinkit,wikipedia,wiki_pageviews,591.0
+2026-12-05,2026-11-05,Zepto,wikipedia,wiki_pageviews,467.0
+2026-12-05,2026-11-06,Zepto,wikipedia,wiki_pageviews,406.0
+2026-12-05,2026-11-07,Zepto,wikipedia,wiki_pageviews,443.0
+2026-12-05,2026-11-08,Zepto,wikipedia,wiki_pageviews,437.0
+2026-12-05,2026-11-09,Zepto,wikipedia,wiki_pageviews,448.0
+2026-12-05,2026-11-10,Zepto,wikipedia,wiki_pageviews,443.0
+2026-12-05,2026-11-11,Zepto,wikipedia,wiki_pageviews,461.0
+2026-12-05,2026-11-12,Zepto,wikipedia,wiki_pageviews,473.0
+2026-12-05,2026-11-13,Zepto,wikipedia,wiki_pageviews,377.0
+2026-12-05,2026-11-14,Zepto,wikipedia,wiki_pageviews,372.0
+2026-12-05,2026-11-15,Zepto,wikipedia,wiki_pageviews,436.0
+2026-12-05,2026-11-16,Zepto,wikipedia,wiki_pageviews,415.0
+2026-12-05,2026-11-17,Zepto,wikipedia,wiki_pageviews,434.0
+2026-12-05,2026-11-18,Zepto,wikipedia,wiki_pageviews,403.0
+2026-12-05,2026-11-19,Zepto,wikipedia,wiki_pageviews,371.0
+2026-12-05,2026-11-20,Zepto,wikipedia,wiki_pageviews,332.0
+2026-12-05,2026-11-21,Zepto,wikipedia,wiki_pageviews,368.0
+2026-12-05,2026-11-22,Zepto,wikipedia,wiki_pageviews,323.0
+2026-12-05,2026-11-23,Zepto,wikipedia,wiki_pageviews,373.0
+2026-12-05,2026-11-24,Zepto,wikipedia,wiki_pageviews,388.0
+2026-12-05,2026-11-25,Zepto,wikipedia,wiki_pageviews,346.0
+2026-12-05,2026-11-26,Zepto,wikipedia,wiki_pageviews,417.0
+2026-12-05,2026-11-27,Zepto,wikipedia,wiki_pageviews,431.0
+2026-12-05,2026-11-28,Zepto,wikipedia,wiki_pageviews,469.0
+2026-12-05,2026-11-29,Zepto,wikipedia,wiki_pageviews,373.0
+2026-12-05,2026-11-30,Zepto,wikipedia,wiki_pageviews,421.0
+2026-12-05,2026-12-01,Zepto,wikipedia,wiki_pageviews,411.0
+2026-12-05,2026-12-02,Zepto,wikipedia,wiki_pageviews,395.0
+2026-12-05,2026-12-03,Zepto,wikipedia,wiki_pageviews,365.0
+2026-12-05,2026-12-04,Zepto,wikipedia,wiki_pageviews,355.0
+2026-12-05,2026-12-05,Blinkit,play_store,play_rating,4.5960064
+2026-12-05,2026-12-05,Blinkit,play_store,play_ratings_count,10857637.0
+2026-12-05,2026-12-05,Blinkit,play_store,play_reviews_count,1312619.0
+2026-12-05,2026-12-05,Zepto,play_store,play_rating,4.6742277
+2026-12-05,2026-12-05,Zepto,play_store,play_ratings_count,5087470.0
+2026-12-05,2026-12-05,Zepto,play_store,play_reviews_count,476342.0
+2026-12-05,2026-12-05,Swiggy Instamart,play_store,play_rating,4.6198063
+2026-12-05,2026-12-05,Swiggy Instamart,play_store,play_ratings_count,2330290.0
+2026-12-05,2026-12-05,Swiggy Instamart,play_store,play_reviews_count,134786.0
+2026-12-05,2026-12-05,Flipkart Minutes,play_store,play_rating,4.661399
+2026-12-05,2026-12-05,Flipkart Minutes,play_store,play_ratings_count,26358.0
+2026-12-05,2026-12-05,Flipkart Minutes,play_store,play_reviews_count,1554.0
