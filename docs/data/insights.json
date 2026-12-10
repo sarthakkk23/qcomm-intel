@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:30:57+00:00",
+  "generated_at": "2026-12-10T16:03:18+00:00",
   "rules": [
     {
       "id": "share_shift",
@@ -22,6 +22,20 @@
       "description": "Share of recent Play Store reviews that are 1-2 star complaints about a theme moves at least 3.0 pts, week on week"
     }
   ],
-  "insights": [],
+  "insights": [
+    {
+      "rule": "share_shift",
+      "brand": "Blinkit",
+      "source": "wikipedia",
+      "text": "Blinkit's Wikipedia pageview share rose 3.1 pts week on week, from 62.2% to 65.3%.",
+      "value": 3.088,
+      "threshold": 3.0,
+      "strength": 1.03,
+      "window": [
+        "2026-12-03",
+        "2026-12-09"
+      ]
+    }
+  ],
   "errors": []
 }

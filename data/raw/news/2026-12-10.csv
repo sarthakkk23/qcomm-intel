@@ -1,0 +1,59 @@
+fetch_date,date,brand,source,metric,value
+2026-12-10,2026-11-11,Blinkit,gdelt,avg_tone,0.0
+2026-12-10,2026-11-12,Blinkit,gdelt,avg_tone,0.0
+2026-12-10,2026-11-13,Blinkit,gdelt,avg_tone,-4.2146
+2026-12-10,2026-11-14,Blinkit,gdelt,avg_tone,0.0
+2026-12-10,2026-11-15,Blinkit,gdelt,avg_tone,1.4572
+2026-12-10,2026-11-16,Blinkit,gdelt,avg_tone,0.0
+2026-12-10,2026-11-18,Blinkit,gdelt,avg_tone,0.0
+2026-12-10,2026-11-19,Blinkit,gdelt,avg_tone,0.0
+2026-12-10,2026-11-20,Blinkit,gdelt,avg_tone,0.2757
+2026-12-10,2026-11-21,Blinkit,gdelt,avg_tone,0.0
+2026-12-10,2026-11-22,Blinkit,gdelt,avg_tone,0.0
+2026-12-10,2026-11-23,Blinkit,gdelt,avg_tone,0.0
+2026-12-10,2026-11-24,Blinkit,gdelt,avg_tone,0.0
+2026-12-10,2026-11-25,Blinkit,gdelt,avg_tone,0.0
+2026-12-10,2026-11-26,Blinkit,gdelt,avg_tone,0.0
+2026-12-10,2026-11-27,Blinkit,gdelt,avg_tone,-1.3699
+2026-12-10,2026-11-28,Blinkit,gdelt,avg_tone,-0.3704
+2026-12-10,2026-11-29,Blinkit,gdelt,avg_tone,1.6878
+2026-12-10,2026-11-30,Blinkit,gdelt,avg_tone,0.0
+2026-12-10,2026-12-01,Blinkit,gdelt,avg_tone,0.0
+2026-12-10,2026-12-02,Blinkit,gdelt,avg_tone,0.0
+2026-12-10,2026-12-03,Blinkit,gdelt,avg_tone,0.0
+2026-12-10,2026-12-04,Blinkit,gdelt,avg_tone,0.0
+2026-12-10,2026-12-05,Blinkit,gdelt,avg_tone,-8.9362
+2026-12-10,2026-12-06,Blinkit,gdelt,avg_tone,0.0
+2026-12-10,2026-12-07,Blinkit,gdelt,avg_tone,0.0
+2026-12-10,2026-12-08,Blinkit,gdelt,avg_tone,0.0
+2026-12-10,2026-12-09,Blinkit,gdelt,avg_tone,-0.6993
+2026-12-10,2026-12-10,Blinkit,gdelt,avg_tone,0.0
+2026-12-10,2026-11-11,Swiggy Instamart,gdelt,avg_tone,0.0
+2026-12-10,2026-11-12,Swiggy Instamart,gdelt,avg_tone,0.0
+2026-12-10,2026-11-13,Swiggy Instamart,gdelt,avg_tone,0.0
+2026-12-10,2026-11-14,Swiggy Instamart,gdelt,avg_tone,0.0
+2026-12-10,2026-11-15,Swiggy Instamart,gdelt,avg_tone,0.0
+2026-12-10,2026-11-16,Swiggy Instamart,gdelt,avg_tone,0.0
+2026-12-10,2026-11-18,Swiggy Instamart,gdelt,avg_tone,0.0
+2026-12-10,2026-11-19,Swiggy Instamart,gdelt,avg_tone,0.0
+2026-12-10,2026-11-20,Swiggy Instamart,gdelt,avg_tone,0.0
+2026-12-10,2026-11-21,Swiggy Instamart,gdelt,avg_tone,0.0
+2026-12-10,2026-11-22,Swiggy Instamart,gdelt,avg_tone,0.0
+2026-12-10,2026-11-23,Swiggy Instamart,gdelt,avg_tone,0.0
+2026-12-10,2026-11-24,Swiggy Instamart,gdelt,avg_tone,0.0
+2026-12-10,2026-11-25,Swiggy Instamart,gdelt,avg_tone,0.0
+2026-12-10,2026-11-26,Swiggy Instamart,gdelt,avg_tone,0.0
+2026-12-10,2026-11-27,Swiggy Instamart,gdelt,avg_tone,0.0
+2026-12-10,2026-11-28,Swiggy Instamart,gdelt,avg_tone,0.0
+2026-12-10,2026-11-29,Swiggy Instamart,gdelt,avg_tone,3.3333
+2026-12-10,2026-11-30,Swiggy Instamart,gdelt,avg_tone,0.0
+2026-12-10,2026-12-01,Swiggy Instamart,gdelt,avg_tone,0.0
+2026-12-10,2026-12-02,Swiggy Instamart,gdelt,avg_tone,0.0
+2026-12-10,2026-12-03,Swiggy Instamart,gdelt,avg_tone,0.0
+2026-12-10,2026-12-04,Swiggy Instamart,gdelt,avg_tone,0.0
+2026-12-10,2026-12-05,Swiggy Instamart,gdelt,avg_tone,-8.9362
+2026-12-10,2026-12-06,Swiggy Instamart,gdelt,avg_tone,0.0
+2026-12-10,2026-12-07,Swiggy Instamart,gdelt,avg_tone,0.0
+2026-12-10,2026-12-08,Swiggy Instamart,gdelt,avg_tone,0.0
+2026-12-10,2026-12-09,Swiggy Instamart,gdelt,avg_tone,1.1958
+2026-12-10,2026-12-10,Swiggy Instamart,gdelt,avg_tone,0.0
