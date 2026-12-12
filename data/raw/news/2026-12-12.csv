@@ -1,0 +1,82 @@
+fetch_date,date,brand,source,metric,value
+2026-12-12,2026-11-13,Blinkit,gdelt,avg_tone,-4.2146
+2026-12-12,2026-11-14,Blinkit,gdelt,avg_tone,0.0
+2026-12-12,2026-11-15,Blinkit,gdelt,avg_tone,1.4572
+2026-12-12,2026-11-16,Blinkit,gdelt,avg_tone,0.0
+2026-12-12,2026-11-18,Blinkit,gdelt,avg_tone,0.0
+2026-12-12,2026-11-19,Blinkit,gdelt,avg_tone,0.0
+2026-12-12,2026-11-20,Blinkit,gdelt,avg_tone,0.2757
+2026-12-12,2026-11-21,Blinkit,gdelt,avg_tone,0.0
+2026-12-12,2026-11-22,Blinkit,gdelt,avg_tone,0.0
+2026-12-12,2026-11-23,Blinkit,gdelt,avg_tone,0.0
+2026-12-12,2026-11-24,Blinkit,gdelt,avg_tone,0.0
+2026-12-12,2026-11-25,Blinkit,gdelt,avg_tone,0.0
+2026-12-12,2026-11-26,Blinkit,gdelt,avg_tone,0.0
+2026-12-12,2026-11-27,Blinkit,gdelt,avg_tone,-1.3699
+2026-12-12,2026-11-28,Blinkit,gdelt,avg_tone,-0.3704
+2026-12-12,2026-11-29,Blinkit,gdelt,avg_tone,1.6878
+2026-12-12,2026-11-30,Blinkit,gdelt,avg_tone,0.0
+2026-12-12,2026-12-01,Blinkit,gdelt,avg_tone,0.0
+2026-12-12,2026-12-02,Blinkit,gdelt,avg_tone,0.0
+2026-12-12,2026-12-03,Blinkit,gdelt,avg_tone,0.0
+2026-12-12,2026-12-04,Blinkit,gdelt,avg_tone,0.0
+2026-12-12,2026-12-05,Blinkit,gdelt,avg_tone,-8.9362
+2026-12-12,2026-12-06,Blinkit,gdelt,avg_tone,0.0
+2026-12-12,2026-12-07,Blinkit,gdelt,avg_tone,0.0
+2026-12-12,2026-12-08,Blinkit,gdelt,avg_tone,0.0
+2026-12-12,2026-12-09,Blinkit,gdelt,avg_tone,-0.6993
+2026-12-12,2026-12-10,Blinkit,gdelt,avg_tone,0.0
+2026-12-12,2026-11-13,Swiggy Instamart,gdelt,article_count,0.0
+2026-12-12,2026-11-13,Swiggy Instamart,gdelt,gdelt_total_articles,5213.0
+2026-12-12,2026-11-14,Swiggy Instamart,gdelt,article_count,0.0
+2026-12-12,2026-11-14,Swiggy Instamart,gdelt,gdelt_total_articles,3545.0
+2026-12-12,2026-11-15,Swiggy Instamart,gdelt,article_count,0.0
+2026-12-12,2026-11-15,Swiggy Instamart,gdelt,gdelt_total_articles,1819.0
+2026-12-12,2026-11-16,Swiggy Instamart,gdelt,article_count,0.0
+2026-12-12,2026-11-16,Swiggy Instamart,gdelt,gdelt_total_articles,2280.0
+2026-12-12,2026-11-18,Swiggy Instamart,gdelt,article_count,0.0
+2026-12-12,2026-11-18,Swiggy Instamart,gdelt,gdelt_total_articles,3083.0
+2026-12-12,2026-11-19,Swiggy Instamart,gdelt,article_count,0.0
+2026-12-12,2026-11-19,Swiggy Instamart,gdelt,gdelt_total_articles,7959.0
+2026-12-12,2026-11-20,Swiggy Instamart,gdelt,article_count,0.0
+2026-12-12,2026-11-20,Swiggy Instamart,gdelt,gdelt_total_articles,29934.0
+2026-12-12,2026-11-21,Swiggy Instamart,gdelt,article_count,0.0
+2026-12-12,2026-11-21,Swiggy Instamart,gdelt,gdelt_total_articles,15238.0
+2026-12-12,2026-11-22,Swiggy Instamart,gdelt,article_count,0.0
+2026-12-12,2026-11-22,Swiggy Instamart,gdelt,gdelt_total_articles,17835.0
+2026-12-12,2026-11-23,Swiggy Instamart,gdelt,article_count,0.0
+2026-12-12,2026-11-23,Swiggy Instamart,gdelt,gdelt_total_articles,8004.0
+2026-12-12,2026-11-24,Swiggy Instamart,gdelt,article_count,0.0
+2026-12-12,2026-11-24,Swiggy Instamart,gdelt,gdelt_total_articles,53231.0
+2026-12-12,2026-11-25,Swiggy Instamart,gdelt,article_count,0.0
+2026-12-12,2026-11-25,Swiggy Instamart,gdelt,gdelt_total_articles,40220.0
+2026-12-12,2026-11-26,Swiggy Instamart,gdelt,article_count,0.0
+2026-12-12,2026-11-26,Swiggy Instamart,gdelt,gdelt_total_articles,43436.0
+2026-12-12,2026-11-27,Swiggy Instamart,gdelt,article_count,0.0
+2026-12-12,2026-11-27,Swiggy Instamart,gdelt,gdelt_total_articles,27412.0
+2026-12-12,2026-11-28,Swiggy Instamart,gdelt,article_count,0.0
+2026-12-12,2026-11-28,Swiggy Instamart,gdelt,gdelt_total_articles,69718.0
+2026-12-12,2026-11-29,Swiggy Instamart,gdelt,article_count,1.0
+2026-12-12,2026-11-29,Swiggy Instamart,gdelt,gdelt_total_articles,68796.0
+2026-12-12,2026-11-30,Swiggy Instamart,gdelt,article_count,0.0
+2026-12-12,2026-11-30,Swiggy Instamart,gdelt,gdelt_total_articles,33075.0
+2026-12-12,2026-12-01,Swiggy Instamart,gdelt,article_count,0.0
+2026-12-12,2026-12-01,Swiggy Instamart,gdelt,gdelt_total_articles,20209.0
+2026-12-12,2026-12-02,Swiggy Instamart,gdelt,article_count,0.0
+2026-12-12,2026-12-02,Swiggy Instamart,gdelt,gdelt_total_articles,24292.0
+2026-12-12,2026-12-03,Swiggy Instamart,gdelt,article_count,0.0
+2026-12-12,2026-12-03,Swiggy Instamart,gdelt,gdelt_total_articles,13525.0
+2026-12-12,2026-12-04,Swiggy Instamart,gdelt,article_count,0.0
+2026-12-12,2026-12-04,Swiggy Instamart,gdelt,gdelt_total_articles,17797.0
+2026-12-12,2026-12-05,Swiggy Instamart,gdelt,article_count,1.0
+2026-12-12,2026-12-05,Swiggy Instamart,gdelt,gdelt_total_articles,4943.0
+2026-12-12,2026-12-06,Swiggy Instamart,gdelt,article_count,0.0
+2026-12-12,2026-12-06,Swiggy Instamart,gdelt,gdelt_total_articles,3299.0
+2026-12-12,2026-12-07,Swiggy Instamart,gdelt,article_count,0.0
+2026-12-12,2026-12-07,Swiggy Instamart,gdelt,gdelt_total_articles,2896.0
+2026-12-12,2026-12-08,Swiggy Instamart,gdelt,article_count,0.0
+2026-12-12,2026-12-08,Swiggy Instamart,gdelt,gdelt_total_articles,3965.0
+2026-12-12,2026-12-09,Swiggy Instamart,gdelt,article_count,1.0
+2026-12-12,2026-12-09,Swiggy Instamart,gdelt,gdelt_total_articles,6492.0
+2026-12-12,2026-12-10,Swiggy Instamart,gdelt,article_count,0.0
+2026-12-12,2026-12-10,Swiggy Instamart,gdelt,gdelt_total_articles,4979.0
